@@ -1,9 +1,9 @@
 /**
- * Wedding RSVP receiver for Nipuni & Danuka.
+ * Wedding RSVP receiver for Sachini & Sujith.
  * Paste into Extensions > Apps Script of the RSVP spreadsheet, then Deploy > New deployment > Web app.
  */
 
-const SPREADSHEET_ID = '1TbyrQ5dKvYW0xJJH3AJBe9P4zhzMupstMf9i5HfhKrE';
+const SPREADSHEET_ID = '1i1pUeBWvhGovqPopXmfSxIHXbTyuttiRYt-my-pXOXY';
 const SHEET_NAME = 'RSVP';
 const TIME_ZONE = 'Asia/Colombo';
 
