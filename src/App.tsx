@@ -41,7 +41,7 @@ const INVITATION = {
 
 const MAX_RSVP_GUESTS = 10;
 
-const backgroundMusic = "/ssstik.io_1787238853044.mp3";
+const backgroundMusic = "/aaley-wandanawak-dilki-uresha-nadun-gimhana (mp3cut.net).mp3";
 const googleScriptUrl =
   "https://script.google.com/macros/s/AKfycbw7tJKfa04LjUm6c5Mbz-eWayfJUzzq-mFBhQvJPgtpPXIeq6YUjmKYAf9LKchaeHQ1Pg/exec";
 
